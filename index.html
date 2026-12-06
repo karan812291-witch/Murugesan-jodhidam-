@@ -2,7 +2,7 @@
 <html lang="ta">
 <head>
   <!-- MJ_RELEASE_NOTES:
-  - v28.09: Version synced to v28.09 across all Murugesan Jodhidam apps.
+  - v28.11: Version synced to v28.11 across all Murugesan Jodhidam apps.
   - v27.09: Recalibrated 28-Number Pambu Panchangam Auto-Fallback Engine on ALL 38 YEARS (1989-2027, 13,879 days) + 38-year (1989-2026) Paambu Padasaram. Uploaded Cloud/Local JSON ALWAYS retains 1st preference.
   - v26.74: Recalibrated 28-Number Pambu Panchangam Auto-Fallback Engine on 31 years (1989-2020, 11,323 days) + verified against 38-year (1989-2026) Paambu Padasaram: Nakshatra End MAE improved to 0.055 naz (1.3 min), Tithi End MAE improved 44% to 0.063 naz (1.5 min), Agazh MAE improved to 0.97 vin. Uploaded Cloud/Local JSON ALWAYS retains 1st preference.
   - v26.73: Added 22-Year (8,035-day) Calibrated 28-Number Pambu Panchangam Auto-Fallback Engine for dates outside uploaded JSON years (e.g., pre-1989 & 2027+). Uploaded Cloud/Local JSON ALWAYS retains 1st preference whenever present.
@@ -658,7 +658,7 @@
 <style>@media print { #mjUniversalAppLockFloatingBar, #mjFloatNotifWrap, #mjPendingKycAlertPill, #toastContainer, .no-print { display: none !important; } }</style>
 
 <style id="mjProUiPolishCss">
-  /* ===== TOP-TIER UI POLISH & ZERO-CLIPPING SIDEBAR (v28.09) ===== */
+  /* ===== TOP-TIER UI POLISH & ZERO-CLIPPING SIDEBAR (v28.11) ===== */
   html, body {
     overflow-x: hidden !important;
     -webkit-font-smoothing: antialiased;
@@ -786,7 +786,7 @@
 
 <style id="mjEnterpriseDesignSystemCss">
   @media screen {
-    /* ===== USER APP: WARM HERITAGE IVORY & ROYAL MAROON DESIGN SYSTEM (v28.09) ===== */
+    /* ===== USER APP: WARM HERITAGE IVORY & ROYAL MAROON DESIGN SYSTEM (v28.11) ===== */
     :root {
       --mj-canvas: #f6f2eb;
       --mj-surface: #ffffff;
@@ -890,7 +890,7 @@
 
 <style id="mjFlagshipV2760Css">
   @media screen {
-    /* ===== FLAGSHIP TIER-1 PRODUCT POLISH (v28.09) ===== */
+    /* ===== FLAGSHIP TIER-1 PRODUCT POLISH (v28.11) ===== */
     /* 1. Kill amateur blinking/flashing hint boxes */
     .mj-blink-hint-box {
       display: none !important;
@@ -1023,7 +1023,7 @@
 
 <style id="mjNativeFeelV2764Css">
   @media screen {
-    /* ===== NATIVE APP FEEL: MOTION, BOTTOM SHEETS & VECTOR ICONS (v28.09) ===== */
+    /* ===== NATIVE APP FEEL: MOTION, BOTTOM SHEETS & VECTOR ICONS (v28.11) ===== */
     html {
       scroll-behavior: smooth;
       -webkit-tap-highlight-color: transparent;
@@ -1169,7 +1169,7 @@
 
 <style id="mjAdvancedFigmaV2766Css">
   @media screen {
-    /* ===== FIGMA-GRADE DESIGN TOKENS & GPU MOTION ENGINE (v28.09) ===== */
+    /* ===== FIGMA-GRADE DESIGN TOKENS & GPU MOTION ENGINE (v28.11) ===== */
     :root {
       --mj-spring: cubic-bezier(0.22, 1, 0.36, 1);
       --mj-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
@@ -1312,7 +1312,7 @@
 
 
 <style id="mjHideCalcStepsUserOnlyV2774Css">
-  /* IP Protection (v28.09): Keep 6-step/12-step internal calculation blueprint strictly in Master App */
+  /* IP Protection (v28.11): Keep 6-step/12-step internal calculation blueprint strictly in Master App */
   #btnTabCalcStepsView,
   #calcStepsTabContainer,
   #kaiKanakkuTabContainer {
@@ -1360,6 +1360,51 @@
       }
     }
   </style>
+
+<style id="mjSideMenuExecutiveV2810Css">
+  #mjSideMenuDrawer {
+    background: #fcfaf6 !important;
+    border-right: 3px solid #b47814 !important;
+    width: 88vw !important;
+    max-width: 360px !important;
+  }
+  #mjSideMenuDrawer > div:last-child {
+    padding: 14px 12px 28px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+  #mjSideMenuDrawer > div:last-child > div,
+  #mjSideMenuDrawer > div:last-child > section {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    border-radius: 14px !important;
+  }
+  #mjSideMenuDrawer button[onclick*="switchMainAppTab"],
+  #mjSideMenuDrawer button.mj-menu-clean-item {
+    width: 100% !important;
+    min-height: 42px !important;
+    padding: 9px 12px !important;
+    border-radius: 12px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    text-align: left !important;
+    font-size: 12.5px !important;
+    font-weight: 800 !important;
+    line-height: 1.3 !important;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05) !important;
+    transition: transform 0.12s ease, box-shadow 0.12s ease !important;
+  }
+  #mjSideMenuDrawer button[onclick*="switchMainAppTab"]:active {
+    transform: scale(0.985) !important;
+  }
+  #mjSideMenuDrawer .grid {
+    gap: 8px !important;
+  }
+</style>
+
 </head>
 <body class="min-h-screen flex flex-col">
   <div id="mjProSplash" class="no-print" aria-hidden="true">
@@ -1499,7 +1544,7 @@
         <div>
           <div class="flex flex-wrap items-center gap-2">
             <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-white">முருகேசன் ஜோதிடம்</h1>
-            <span id="mjTopVersionBadge" class="text-[11px] sm:text-xs font-black px-2.5 py-0.5 rounded-full bg-cyan-300 text-slate-950 border border-white/80 shadow">⚡ பதிப்பு: v28.09</span>
+            <span id="mjTopVersionBadge" class="text-[11px] sm:text-xs font-black px-2.5 py-0.5 rounded-full bg-cyan-300 text-slate-950 border border-white/80 shadow">⚡ பதிப்பு: v28.11</span>
             <button id="mjTanglishToggleBtn" type="button" class="text-[11px] sm:text-xs font-black px-2.5 py-0.5 rounded-full bg-emerald-300 text-slate-950 border border-white/80 shadow cursor-pointer">அ தமிழ்: ON</button>
             
             
@@ -7852,7 +7897,7 @@
             } catch (ce) {}
           }
         };
-        // PRIMARY ENGINE (v28.09): Chrome Native SVG foreignObject renderer (html-to-image)
+        // PRIMARY ENGINE (v28.11): Chrome Native SVG foreignObject renderer (html-to-image)
         // Uses the browser's REAL HarfBuzz + Skia engine -> 100% pixel-identical Tamil alignment for Note 1 & Note 2!
         if (window.htmlToImage && typeof window.htmlToImage.toCanvas === "function") {
           const h2iBase = {
@@ -12942,13 +12987,13 @@
 
     function mjBuildCompleteUserManualIntroPages() {
       return `
-        <!-- கையேடு பக்கம் A: ஆப் முழு பயன்பாட்டு வழிகாட்டி (User Instructions v28.09) -->
+        <!-- கையேடு பக்கம் A: ஆப் முழு பயன்பாட்டு வழிகாட்டி (User Instructions v28.11) -->
         <div class="puthagam-page manual-a4-page">
           <div class="puthagam-frame-red">
             <div class="space-y-2.5">
               <div class="text-center border-b-2 border-[#8b1c1c] pb-2">
                 <div class="inline-block px-3.5 py-0.5 rounded-full bg-[#8b1c1c] text-amber-100 text-[11px] font-extrabold tracking-wide mb-1">
-                  📘 அதிகாரப்பூர்வ பயனர் கையேடு &amp; கணித விளக்கப் புத்தகம் (v28.09)
+                  📘 அதிகாரப்பூர்வ பயனர் கையேடு &amp; கணித விளக்கப் புத்தகம் (v28.11)
                 </div>
                 <h2 class="text-xl font-extrabold text-[#7f1d1d] serif-ta">முருகேசன் ஜோதிடம் — ஆப் பயன்பாட்டு வழிகாட்டி</h2>
                 <p class="text-[11px] font-bold text-slate-700 mt-0.5">
@@ -13462,7 +13507,7 @@
       </div>
 
       
-      <!-- 🔒 App Lock Control inside Menu (v28.09) -->
+      <!-- 🔒 App Lock Control inside Menu (v28.11) -->
       <div id="mjMenuAppLockCard" class="p-3 rounded-xl bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-amber-100 border-2 border-amber-400/70 space-y-2 shadow">
         <div class="flex items-center justify-between gap-2">
           <div class="text-xs sm:text-sm font-black text-amber-300 flex items-center gap-1.5">
@@ -16144,7 +16189,7 @@
           if (txt.includes("உடுமகாதிசை விபரம்") || txt.includes("உடுமகாதிசை இருப்பு")) {
             const btnWrap = document.createElement("div");
             btnWrap.className = "mj-dasa-cal-btn-wrap no-print mb-2 flex justify-end";
-            // Removed Achu Panchangam quick-dasa button per user request (v28.09)
+            // Removed Achu Panchangam quick-dasa button per user request (v28.11)
           }
         });
       }
@@ -25027,7 +25072,7 @@
   };
 
   window.mjGetFriendAutoPayBtnHtml = function () {
-    // v28.09: Clean Hub — users tap into the service first, then pay cleanly inside!
+    // v28.11: Clean Hub — users tap into the service first, then pay cleanly inside!
     return "";
   };
 
@@ -25368,7 +25413,7 @@
     const emailNote = (document.getElementById("inpMjGDriveEmailHint")?.value || "").trim();
     const payload = {
       app: FILE_PREFIX,
-      version: "v28.09",
+      version: "v28.11",
       googleDriveAccountNote: emailNote,
       exportedAt: new Date().toISOString(),
       count: list.length,
@@ -25791,7 +25836,7 @@
 })();
 </script>
 
-<!-- 🔔 Floating Bottom-Right Round Master Notification Widget (v28.09) -->
+<!-- 🔔 Floating Bottom-Right Round Master Notification Widget (v28.11) -->
 <div id="mjFloatNotifWrap" class="no-print fixed bottom-20 right-3 z-[99950] hidden flex flex-col items-end gap-1.5 pointer-events-none">
   <div id="mjFloatNotifPill" class="pointer-events-auto max-w-[220px] pl-3 pr-2 py-1.5 rounded-2xl bg-gradient-to-r from-[#5c0b1b] via-[#881337] to-[#5c0b1b] text-amber-100 border-2 border-amber-400 shadow-2xl flex items-start gap-1.5">
     <div onclick="window.mjHandleFloatNotifClick()" class="min-w-0 flex-1 cursor-pointer">
@@ -26238,7 +26283,7 @@
 })();
 </script>
 
-<!-- ✅ Pre-Calculation Customer Verification Popup (v28.09) -->
+<!-- ✅ Pre-Calculation Customer Verification Popup (v28.11) -->
 <div id="modalMjCalcConfirm" class="no-print fixed inset-0 z-[99970] hidden bg-black/70 backdrop-blur-xs flex items-center justify-center p-4">
   <div class="w-full max-w-md rounded-3xl bg-[#fffdf9] border-2 border-amber-500 shadow-2xl overflow-hidden">
     <div class="px-4 py-3 bg-gradient-to-r from-[#5b0b1a] via-[#7f1d1d] to-[#5b0b1a] text-amber-100 flex items-center justify-between">
@@ -26553,7 +26598,7 @@
 })();
 </script>
 
-<!-- 🏛️ Clean Bottom Page Footer (User Manual + Owner Info + Address) (v28.09) -->
+<!-- 🏛️ Clean Bottom Page Footer (User Manual + Owner Info + Address) (v28.11) -->
 <footer id="mjCleanPageFooter" class="no-print mt-8 mb-20 mx-auto w-full max-w-5xl px-4">
   <div class="rounded-2xl bg-gradient-to-r from-[#2e050d] via-[#4a0b19] to-[#2e050d] text-amber-100 border-2 border-amber-500/60 p-4 shadow-lg text-center space-y-2.5">
     <div class="flex flex-wrap items-center justify-center gap-2">
@@ -26718,14 +26763,14 @@
 <script id="mjV2757UpgradesScript">
 (function () {
   // =========================================================================
-  // 1. COMPLETE, UP-TO-DATE TAMIL USER MANUAL (v28.09) — Always Ready & Never Empty!
+  // 1. COMPLETE, UP-TO-DATE TAMIL USER MANUAL (v28.11) — Always Ready & Never Empty!
   // =========================================================================
   function _buildDetailedUserManualHtml() {
     return ''
       + '<div id="mjV2757DetailedManualCard" class="no-print mb-6 rounded-3xl bg-[#fffdf9] border-2 border-amber-500 shadow-xl overflow-hidden text-left">'
       + '  <div class="px-5 py-4 bg-gradient-to-r from-[#3b0711] via-[#6b0f22] to-[#3b0711] text-amber-50 flex flex-wrap items-center justify-between gap-2">'
       + '    <div>'
-      + '      <div class="text-[11px] font-black text-amber-300 uppercase tracking-wider">📖 முருகேசன் ஜோதிடம் — முழுமையான பயனர் கையேடு (v28.09)</div>'
+      + '      <div class="text-[11px] font-black text-amber-300 uppercase tracking-wider">📖 முருகேசன் ஜோதிடம் — முழுமையான பயனர் கையேடு (v28.11)</div>'
       + '      <h2 class="text-base sm:text-xl font-black text-white mt-0.5">ஆப்பை எளிமையாகப் பயன்படுத்துவது எப்படி? (படிப்படியான வழிகாட்டி)</h2>'
       + '    </div>'
       + '    <button type="button" onclick="if(typeof switchMainAppTab===\'function\') switchMainAppTab(\'book\'); window.scrollTo({top:0,behavior:\'smooth\'});" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs shadow cursor-pointer">← ஜாதகப் பக்கத்திற்கு திரும்பு</button>'
@@ -26978,7 +27023,7 @@
       const st = window.mjGetAppLockState();
       st.lockMode = chosenMode;
       st.timerSec = chosenSec;
-      st.idleMin = 0; // Handled cleanly by our v28.09 unified exit/timer controller below
+      st.idleMin = 0; // Handled cleanly by our v28.11 unified exit/timer controller below
       window.mjSaveAppLockState(st);
       _syncMenuLockCardUI();
     }
@@ -27041,7 +27086,7 @@
 
 <script id="mjV2758ProPaymentUiScript">
 (function () {
-  // Clean, top-tier fintech-grade Payment, Wallet & Offers Card (v28.09)
+  // Clean, top-tier fintech-grade Payment, Wallet & Offers Card (v28.11)
   const _origGetUpiBox = window.mjGetUpiPaymentBoxHtml;
   window.mjGetUpiPaymentBoxHtml = function (serviceKey, labelTa) {
     try {
@@ -27184,7 +27229,7 @@
 </script>
 
 
-<!-- 🌟 Friend App v28.09 Modals (Wallet Passbook) -->
+<!-- 🌟 Friend App v28.11 Modals (Wallet Passbook) -->
 <div id="modalMjWalletPassbook" class="no-print fixed inset-0 z-[100180] hidden bg-slate-950/80 backdrop-blur-xs flex items-center justify-center p-3 overflow-y-auto">
   <div class="w-full max-w-lg rounded-3xl bg-white border-2 border-amber-500 shadow-2xl overflow-hidden my-auto">
     <div class="px-4 py-3 bg-gradient-to-r from-[#2d050d] via-[#5c0b1b] to-[#2d050d] text-amber-50 flex items-center justify-between">
@@ -27855,7 +27900,7 @@
 </script>
 
 
-<!-- 🔔 v28.09: Android Mobile Notification Permission Unblock & Test Modal -->
+<!-- 🔔 v28.11: Android Mobile Notification Permission Unblock & Test Modal -->
 <div id="modalMjNotifHelpGuide" class="no-print fixed inset-0 z-[100230] hidden bg-slate-950/85 backdrop-blur-xs flex items-center justify-center p-4">
   <div class="w-full max-w-md rounded-3xl bg-white border-2 border-amber-500 shadow-2xl overflow-hidden">
     <div class="px-4 py-3 bg-gradient-to-r from-[#2d050d] via-[#5c0b1b] to-[#2d050d] text-amber-50 flex items-center justify-between">
@@ -29406,6 +29451,107 @@
     setTimeout(injectTempleBtn, 400);
   })();
   </script>
+
+
+
+<script id="mjUserOffersHubV2810Script">
+(function () {
+  if (window._mjUserOffersHubV2810Loaded) return;
+  window._mjUserOffersHubV2810Loaded = true;
+
+  var OFFERS_DOC_ID = "app_offers_hub_v1";
+  var OFFERS_LS_KEY = "MJ_OFFERS_HUB_CACHE_V1";
+
+  function _esc(s) {
+    return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function _loadCache() {
+    try {
+      var raw = JSON.parse(localStorage.getItem(OFFERS_LS_KEY) || "null");
+      if (raw && typeof raw === "object") return raw;
+    } catch (e) {}
+    return { freePoruthamWithJathagam: true, activeFestivalOffer: null };
+  }
+
+  window._mjOffersHubCfg = _loadCache();
+
+  function _renderFestivalBanner() {
+    var old = document.getElementById("mjUserFestivalOfferBannerV2810");
+    if (old) old.remove();
+    var st = window._mjOffersHubCfg || {};
+    var off = st.activeFestivalOffer;
+    if (!off || !off.active) return;
+    if (off.expiresAt && Date.parse(off.expiresAt) <= Date.now()) return;
+    try {
+      if (sessionStorage.getItem("MJ_DISMISSED_OFFER_" + (off.publishedAt || "")) === "1") return;
+    } catch (e) {}
+
+    var banner = document.createElement("div");
+    banner.id = "mjUserFestivalOfferBannerV2810";
+    banner.className = "no-print mx-auto max-w-4xl px-3 pt-2";
+    banner.innerHTML = ''
+      + '<div class="p-3 rounded-2xl bg-gradient-to-r from-[#4a0b18] via-[#6b0f22] to-[#4a0b18] text-white border-2 border-amber-400 shadow-lg flex flex-wrap items-center justify-between gap-2">'
+      + '  <div class="min-w-0 flex-1">'
+      + '    <div class="flex flex-wrap items-center gap-1.5">'
+      + '      <span class="px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[10px] font-black">🎉 ' + _esc(off.badge || "சிறப்புச் சலுகை") + '</span>'
+      + '      <span class="font-black text-xs sm:text-sm text-amber-200">' + _esc(off.title || "") + '</span>'
+      + '    </div>'
+      + '    <div class="text-[11px] font-bold text-amber-50/95 mt-0.5 leading-snug">' + _esc(off.message || "") + '</div>'
+      + '  </div>'
+      + '  <div class="flex items-center gap-1.5 shrink-0">'
+      + '    <button type="button" onclick="if(typeof window.mjOpenServiceRechargePicker===\'function\'){window.mjOpenServiceRechargePicker(\'jathagam\');}" class="px-3 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs shadow cursor-pointer">🎁 சலுகை பெறுக</button>'
+      + '    <button type="button" onclick="try{sessionStorage.setItem(\'MJ_DISMISSED_OFFER_' + _esc(off.publishedAt || "") + '\',\'1\');}catch(e){} var b=document.getElementById(\'mjUserFestivalOfferBannerV2810\');if(b)b.remove();" class="w-7 h-7 rounded-full bg-white/15 text-white font-black text-xs cursor-pointer">✕</button>'
+      + '  </div>'
+      + '</div>';
+    var mainEl = document.querySelector("main") || document.body;
+    if (mainEl && mainEl.firstChild) mainEl.insertBefore(banner, mainEl.firstChild);
+  }
+
+  function _wrapPoruthamFreeCombo() {
+    if (typeof window.mjCalculatePoruthamNow === "function" && !window.mjCalculatePoruthamNow.__comboV2810) {
+      var prevPor = window.mjCalculatePoruthamNow;
+      window.mjCalculatePoruthamNow = async function () {
+        var comboOn = !window._mjOffersHubCfg || window._mjOffersHubCfg.freePoruthamWithJathagam !== false;
+        var w = window._mjWallet || {};
+        var doc = window._mjUserDocSnapshot || {};
+        var hasJathagamBuyer = (Number(w.purchased || doc.totalChartsPurchased || 0) > 0)
+          || (Number(w.credits || doc.chartCredits || 0) > 0)
+          || (Number(w.used || doc.usedChartsCount || 0) > 0);
+        if (comboOn && hasJathagamBuyer && !window._mjPoruthamSessionUnlocked) {
+          window._mjPoruthamSessionUnlocked = true;
+          if (typeof showToast === "function") showToast("🎁 ஜாதகம் வாங்கியவர்களுக்கு திருமணப் பொருத்தம் 100% இலவசம்!", "success");
+        }
+        return prevPor.apply(this, arguments);
+      };
+      window.mjCalculatePoruthamNow.__comboV2810 = true;
+    }
+  }
+
+  function _attachUserOffersListener(tries) {
+    if (typeof mjDb === "undefined" || !mjDb) {
+      if (tries > 0) setTimeout(function () { _attachUserOffersListener(tries - 1); }, 1000);
+      return;
+    }
+    try {
+      mjDb.collection("panchangam_years").doc(OFFERS_DOC_ID).onSnapshot(function (doc) {
+        if (doc && doc.exists && doc.data()) {
+          window._mjOffersHubCfg = Object.assign({ freePoruthamWithJathagam: true }, doc.data());
+          try { localStorage.setItem(OFFERS_LS_KEY, JSON.stringify(window._mjOffersHubCfg)); } catch (e) {}
+          _renderFestivalBanner();
+        }
+      }, function () {});
+    } catch (e) {}
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    setTimeout(_renderFestivalBanner, 600);
+    setTimeout(_wrapPoruthamFreeCombo, 900);
+    setTimeout(_wrapPoruthamFreeCombo, 2000);
+    setTimeout(function () { _attachUserOffersListener(10); }, 900);
+  });
+})();
+</script>
 
 </body>
 </html>
