@@ -1,4 +1,4 @@
-const MJ_CACHE_NAME = "murugesan-jodhidam-v28-05";
+const MJ_CACHE_NAME = "murugesan-jodhidam-v28-06";
 const MJ_PRECACHE_URLS = [
   "./",
   "./index.html",
