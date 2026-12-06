@@ -2,7 +2,7 @@
 <html lang="ta">
 <head>
   <!-- MJ_RELEASE_NOTES:
-  - v28.22: Version synced to v28.22 across all Murugesan Jodhidam apps.
+  - v28.24: Version synced to v28.24 across all Murugesan Jodhidam apps.
   - v27.09: Recalibrated 28-Number Pambu Panchangam Auto-Fallback Engine on ALL 38 YEARS (1989-2027, 13,879 days) + 38-year (1989-2026) Paambu Padasaram. Uploaded Cloud/Local JSON ALWAYS retains 1st preference.
   - v26.74: Recalibrated 28-Number Pambu Panchangam Auto-Fallback Engine on 31 years (1989-2020, 11,323 days) + verified against 38-year (1989-2026) Paambu Padasaram: Nakshatra End MAE improved to 0.055 naz (1.3 min), Tithi End MAE improved 44% to 0.063 naz (1.5 min), Agazh MAE improved to 0.97 vin. Uploaded Cloud/Local JSON ALWAYS retains 1st preference.
   - v26.73: Added 22-Year (8,035-day) Calibrated 28-Number Pambu Panchangam Auto-Fallback Engine for dates outside uploaded JSON years (e.g., pre-1989 & 2027+). Uploaded Cloud/Local JSON ALWAYS retains 1st preference whenever present.
@@ -658,7 +658,7 @@
 <style>@media print { #mjUniversalAppLockFloatingBar, #mjFloatNotifWrap, #mjPendingKycAlertPill, #toastContainer, .no-print { display: none !important; } }</style>
 
 <style id="mjProUiPolishCss">
-  /* ===== TOP-TIER UI POLISH & ZERO-CLIPPING SIDEBAR (v28.22) ===== */
+  /* ===== TOP-TIER UI POLISH & ZERO-CLIPPING SIDEBAR (v28.24) ===== */
   html, body {
     overflow-x: hidden !important;
     -webkit-font-smoothing: antialiased;
@@ -786,7 +786,7 @@
 
 <style id="mjEnterpriseDesignSystemCss">
   @media screen {
-    /* ===== USER APP: WARM HERITAGE IVORY & ROYAL MAROON DESIGN SYSTEM (v28.22) ===== */
+    /* ===== USER APP: WARM HERITAGE IVORY & ROYAL MAROON DESIGN SYSTEM (v28.24) ===== */
     :root {
       --mj-canvas: #f6f2eb;
       --mj-surface: #ffffff;
@@ -890,7 +890,7 @@
 
 <style id="mjFlagshipV2760Css">
   @media screen {
-    /* ===== FLAGSHIP TIER-1 PRODUCT POLISH (v28.22) ===== */
+    /* ===== FLAGSHIP TIER-1 PRODUCT POLISH (v28.24) ===== */
     /* 1. Kill amateur blinking/flashing hint boxes */
     .mj-blink-hint-box {
       display: none !important;
@@ -1023,7 +1023,7 @@
 
 <style id="mjNativeFeelV2764Css">
   @media screen {
-    /* ===== NATIVE APP FEEL: MOTION, BOTTOM SHEETS & VECTOR ICONS (v28.22) ===== */
+    /* ===== NATIVE APP FEEL: MOTION, BOTTOM SHEETS & VECTOR ICONS (v28.24) ===== */
     html {
       scroll-behavior: smooth;
       -webkit-tap-highlight-color: transparent;
@@ -1169,7 +1169,7 @@
 
 <style id="mjAdvancedFigmaV2766Css">
   @media screen {
-    /* ===== FIGMA-GRADE DESIGN TOKENS & GPU MOTION ENGINE (v28.22) ===== */
+    /* ===== FIGMA-GRADE DESIGN TOKENS & GPU MOTION ENGINE (v28.24) ===== */
     :root {
       --mj-spring: cubic-bezier(0.22, 1, 0.36, 1);
       --mj-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
@@ -1312,7 +1312,7 @@
 
 
 <style id="mjHideCalcStepsUserOnlyV2774Css">
-  /* IP Protection (v28.22): Keep 6-step/12-step internal calculation blueprint strictly in Master App */
+  /* IP Protection (v28.24): Keep 6-step/12-step internal calculation blueprint strictly in Master App */
   #btnTabCalcStepsView,
   #calcStepsTabContainer,
   #kaiKanakkuTabContainer {
@@ -1547,7 +1547,7 @@
         <div>
           <div class="flex flex-wrap items-center gap-2">
             <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-white">முருகேசன் ஜோதிடம்</h1>
-            <span id="mjTopVersionBadge" class="text-[11px] sm:text-xs font-black px-2.5 py-0.5 rounded-full bg-cyan-300 text-slate-950 border border-white/80 shadow">⚡ பதிப்பு: v28.22</span>
+            <span id="mjTopVersionBadge" class="text-[11px] sm:text-xs font-black px-2.5 py-0.5 rounded-full bg-cyan-300 text-slate-950 border border-white/80 shadow">⚡ பதிப்பு: v28.24</span>
             <button id="mjTanglishToggleBtn" type="button" class="text-[11px] sm:text-xs font-black px-2.5 py-0.5 rounded-full bg-emerald-300 text-slate-950 border border-white/80 shadow cursor-pointer">அ தமிழ்: ON</button>
             
             
@@ -7900,7 +7900,7 @@
             } catch (ce) {}
           }
         };
-        // PRIMARY ENGINE (v28.22): Chrome Native SVG foreignObject renderer (html-to-image)
+        // PRIMARY ENGINE (v28.24): Chrome Native SVG foreignObject renderer (html-to-image)
         // Uses the browser's REAL HarfBuzz + Skia engine -> 100% pixel-identical Tamil alignment for Note 1 & Note 2!
         if (window.htmlToImage && typeof window.htmlToImage.toCanvas === "function") {
           const h2iBase = {
@@ -12990,13 +12990,13 @@
 
     function mjBuildCompleteUserManualIntroPages() {
       return `
-        <!-- கையேடு பக்கம் A: ஆப் முழு பயன்பாட்டு வழிகாட்டி (User Instructions v28.22) -->
+        <!-- கையேடு பக்கம் A: ஆப் முழு பயன்பாட்டு வழிகாட்டி (User Instructions v28.24) -->
         <div class="puthagam-page manual-a4-page">
           <div class="puthagam-frame-red">
             <div class="space-y-2.5">
               <div class="text-center border-b-2 border-[#8b1c1c] pb-2">
                 <div class="inline-block px-3.5 py-0.5 rounded-full bg-[#8b1c1c] text-amber-100 text-[11px] font-extrabold tracking-wide mb-1">
-                  📘 அதிகாரப்பூர்வ பயனர் கையேடு &amp; கணித விளக்கப் புத்தகம் (v28.22)
+                  📘 அதிகாரப்பூர்வ பயனர் கையேடு &amp; கணித விளக்கப் புத்தகம் (v28.24)
                 </div>
                 <h2 class="text-xl font-extrabold text-[#7f1d1d] serif-ta">முருகேசன் ஜோதிடம் — ஆப் பயன்பாட்டு வழிகாட்டி</h2>
                 <p class="text-[11px] font-bold text-slate-700 mt-0.5">
@@ -13510,7 +13510,7 @@
       </div>
 
       
-      <!-- 🔒 App Lock Control inside Menu (v28.22) -->
+      <!-- 🔒 App Lock Control inside Menu (v28.24) -->
       <div id="mjMenuAppLockCard" class="p-3 rounded-xl bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-amber-100 border-2 border-amber-400/70 space-y-2 shadow">
         <div class="flex items-center justify-between gap-2">
           <div class="text-xs sm:text-sm font-black text-amber-300 flex items-center gap-1.5">
@@ -16192,7 +16192,7 @@
           if (txt.includes("உடுமகாதிசை விபரம்") || txt.includes("உடுமகாதிசை இருப்பு")) {
             const btnWrap = document.createElement("div");
             btnWrap.className = "mj-dasa-cal-btn-wrap no-print mb-2 flex justify-end";
-            // Removed Achu Panchangam quick-dasa button per user request (v28.22)
+            // Removed Achu Panchangam quick-dasa button per user request (v28.24)
           }
         });
       }
@@ -25075,7 +25075,7 @@
   };
 
   window.mjGetFriendAutoPayBtnHtml = function () {
-    // v28.22: Clean Hub — users tap into the service first, then pay cleanly inside!
+    // v28.24: Clean Hub — users tap into the service first, then pay cleanly inside!
     return "";
   };
 
@@ -25416,7 +25416,7 @@
     const emailNote = (document.getElementById("inpMjGDriveEmailHint")?.value || "").trim();
     const payload = {
       app: FILE_PREFIX,
-      version: "v28.22",
+      version: "v28.24",
       googleDriveAccountNote: emailNote,
       exportedAt: new Date().toISOString(),
       count: list.length,
@@ -25839,7 +25839,7 @@
 })();
 </script>
 
-<!-- 🔔 Floating Bottom-Right Round Master Notification Widget (v28.22) -->
+<!-- 🔔 Floating Bottom-Right Round Master Notification Widget (v28.24) -->
 <div id="mjFloatNotifWrap" class="no-print fixed bottom-20 right-3 z-[99950] hidden flex flex-col items-end gap-1.5 pointer-events-none">
   <div id="mjFloatNotifPill" class="pointer-events-auto max-w-[220px] pl-3 pr-2 py-1.5 rounded-2xl bg-gradient-to-r from-[#5c0b1b] via-[#881337] to-[#5c0b1b] text-amber-100 border-2 border-amber-400 shadow-2xl flex items-start gap-1.5">
     <div onclick="window.mjHandleFloatNotifClick()" class="min-w-0 flex-1 cursor-pointer">
@@ -26286,7 +26286,7 @@
 })();
 </script>
 
-<!-- ✅ Pre-Calculation Customer Verification Popup (v28.22) -->
+<!-- ✅ Pre-Calculation Customer Verification Popup (v28.24) -->
 <div id="modalMjCalcConfirm" class="no-print fixed inset-0 z-[99970] hidden bg-black/70 backdrop-blur-xs flex items-center justify-center p-4">
   <div class="w-full max-w-md rounded-3xl bg-[#fffdf9] border-2 border-amber-500 shadow-2xl overflow-hidden">
     <div class="px-4 py-3 bg-gradient-to-r from-[#5b0b1a] via-[#7f1d1d] to-[#5b0b1a] text-amber-100 flex items-center justify-between">
@@ -26601,7 +26601,7 @@
 })();
 </script>
 
-<!-- 🏛️ Clean Bottom Page Footer (User Manual + Owner Info + Address) (v28.22) -->
+<!-- 🏛️ Clean Bottom Page Footer (User Manual + Owner Info + Address) (v28.24) -->
 <footer id="mjCleanPageFooter" class="no-print mt-8 mb-20 mx-auto w-full max-w-5xl px-4">
   <div class="rounded-2xl bg-gradient-to-r from-[#2e050d] via-[#4a0b19] to-[#2e050d] text-amber-100 border-2 border-amber-500/60 p-4 shadow-lg text-center space-y-2.5">
     <div class="flex flex-wrap items-center justify-center gap-2">
@@ -26766,14 +26766,14 @@
 <script id="mjV2757UpgradesScript">
 (function () {
   // =========================================================================
-  // 1. COMPLETE, UP-TO-DATE TAMIL USER MANUAL (v28.22) — Always Ready & Never Empty!
+  // 1. COMPLETE, UP-TO-DATE TAMIL USER MANUAL (v28.24) — Always Ready & Never Empty!
   // =========================================================================
   function _buildDetailedUserManualHtml() {
     return ''
       + '<div id="mjV2757DetailedManualCard" class="no-print mb-6 rounded-3xl bg-[#fffdf9] border-2 border-amber-500 shadow-xl overflow-hidden text-left">'
       + '  <div class="px-5 py-4 bg-gradient-to-r from-[#3b0711] via-[#6b0f22] to-[#3b0711] text-amber-50 flex flex-wrap items-center justify-between gap-2">'
       + '    <div>'
-      + '      <div class="text-[11px] font-black text-amber-300 uppercase tracking-wider">📖 முருகேசன் ஜோதிடம் — முழுமையான பயனர் கையேடு (v28.22)</div>'
+      + '      <div class="text-[11px] font-black text-amber-300 uppercase tracking-wider">📖 முருகேசன் ஜோதிடம் — முழுமையான பயனர் கையேடு (v28.24)</div>'
       + '      <h2 class="text-base sm:text-xl font-black text-white mt-0.5">ஆப்பை எளிமையாகப் பயன்படுத்துவது எப்படி? (படிப்படியான வழிகாட்டி)</h2>'
       + '    </div>'
       + '    <button type="button" onclick="if(typeof switchMainAppTab===\'function\') switchMainAppTab(\'book\'); window.scrollTo({top:0,behavior:\'smooth\'});" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs shadow cursor-pointer">← ஜாதகப் பக்கத்திற்கு திரும்பு</button>'
@@ -27026,7 +27026,7 @@
       const st = window.mjGetAppLockState();
       st.lockMode = chosenMode;
       st.timerSec = chosenSec;
-      st.idleMin = 0; // Handled cleanly by our v28.22 unified exit/timer controller below
+      st.idleMin = 0; // Handled cleanly by our v28.24 unified exit/timer controller below
       window.mjSaveAppLockState(st);
       _syncMenuLockCardUI();
     }
@@ -27089,7 +27089,7 @@
 
 <script id="mjV2758ProPaymentUiScript">
 (function () {
-  // Clean, top-tier fintech-grade Payment, Wallet & Offers Card (v28.22)
+  // Clean, top-tier fintech-grade Payment, Wallet & Offers Card (v28.24)
   const _origGetUpiBox = window.mjGetUpiPaymentBoxHtml;
   window.mjGetUpiPaymentBoxHtml = function (serviceKey, labelTa) {
     try {
@@ -27232,7 +27232,7 @@
 </script>
 
 
-<!-- 🌟 Friend App v28.22 Modals (Wallet Passbook) -->
+<!-- 🌟 Friend App v28.24 Modals (Wallet Passbook) -->
 <div id="modalMjWalletPassbook" class="no-print fixed inset-0 z-[100180] hidden bg-slate-950/80 backdrop-blur-xs flex items-center justify-center p-3 overflow-y-auto">
   <div class="w-full max-w-lg rounded-3xl bg-white border-2 border-amber-500 shadow-2xl overflow-hidden my-auto">
     <div class="px-4 py-3 bg-gradient-to-r from-[#2d050d] via-[#5c0b1b] to-[#2d050d] text-amber-50 flex items-center justify-between">
@@ -27903,7 +27903,7 @@
 </script>
 
 
-<!-- 🔔 v28.22: Android Mobile Notification Permission Unblock & Test Modal -->
+<!-- 🔔 v28.24: Android Mobile Notification Permission Unblock & Test Modal -->
 <div id="modalMjNotifHelpGuide" class="no-print fixed inset-0 z-[100230] hidden bg-slate-950/85 backdrop-blur-xs flex items-center justify-center p-4">
   <div class="w-full max-w-md rounded-3xl bg-white border-2 border-amber-500 shadow-2xl overflow-hidden">
     <div class="px-4 py-3 bg-gradient-to-r from-[#2d050d] via-[#5c0b1b] to-[#2d050d] text-amber-50 flex items-center justify-between">
@@ -29808,6 +29808,270 @@
     document.addEventListener("DOMContentLoaded", _bootOfferSyncV2822);
   } else {
     _bootOfferSyncV2822();
+  }
+})();
+</script>
+
+
+<script id="mjUserReferralV2823Script">
+(function () {
+  if (window._mjUserReferralV2823Loaded) return;
+  window._mjUserReferralV2823Loaded = true;
+
+  var PENDING_REF_KEY = "MJ_PENDING_REF_CODE_V1";
+
+  try {
+    var params = new URLSearchParams(window.location.search || "");
+    var refParam = String(params.get("ref") || "").trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
+    if (/^MJ\d{6}$/.test(refParam)) {
+      localStorage.setItem(PENDING_REF_KEY, refParam);
+    }
+  } catch (e) {}
+
+  function _esc(s) {
+    return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function _getMyPhone() {
+    var doc = window._mjUserDocSnapshot || {};
+    var ph = String(doc.phone || "").replace(/\D/g, "").slice(-10);
+    if (ph.length === 10) return ph;
+    try {
+      var prof = (typeof window.mjGetUserProfileSummary === "function") ? window.mjGetUserProfileSummary() : {};
+      ph = String(prof && prof.phone || "").replace(/\D/g, "").slice(-10);
+    } catch (e) {}
+    return ph;
+  }
+
+  function _makeRefCode(phone) {
+    var p = String(phone || "").replace(/\D/g, "").slice(-10);
+    return p.length === 10 ? ("MJ" + p.slice(-6)) : "";
+  }
+
+  window.mjNudgeReferredFriendV2824 = function (friendPhone, friendName) {
+    var p = String(friendPhone || "").replace(/\D/g, "").slice(-10);
+    var nm = String(friendName || "நண்பரே").trim();
+    var msg = "வணக்கம் " + nm + " 🙏 முருகேசன் ஜோதிடம் App-இல் இணைந்ததற்கு நன்றி! உங்கள் முதல் ஜாதக வரவை வாங்கி 26-பக்க அசல் பாம்பு பஞ்சாங்க ஜாதகத்தை உருவாக்கிப் பாருங்கள் (Opening Offer நடப்பில் உள்ளது)!";
+    var url = p.length === 10 ? ("https://wa.me/91" + p + "?text=" + encodeURIComponent(msg)) : ("https://wa.me/?text=" + encodeURIComponent(msg));
+    window.open(url, "_blank");
+  };
+
+  async function _loadMyReferralTracker(myCode) {
+    var box = document.getElementById("mjUserRefTrackerBoxV2824");
+    if (!box || !myCode) return;
+    if (typeof mjDb === "undefined" || !mjDb) {
+      box.innerHTML = '<div class="text-[11px] font-bold text-slate-500">📶 Cloud இணைந்ததும் உங்கள் பரிந்துரை நிலை இங்கே தெரியும்.</div>';
+      return;
+    }
+    try {
+      var snap = await mjDb.collection("panchangam_years").where("referredByCode", "==", myCode).get();
+      var list = [];
+      snap.forEach(function (d) {
+        var v = d.data() || {};
+        list.push({
+          name: String(v.name || v.fullName || v.astrologerName || "நண்பர்").trim(),
+          phone: String(v.phone || "").replace(/\D/g, "").slice(-10),
+          purchased: Number(v.totalChartsPurchased || 0) || 0,
+          status: String(v.referralStatus || "pending_master")
+        });
+      });
+      if (!list.length) {
+        box.innerHTML = '<div class="text-[11px] font-bold text-slate-500">இன்னும் யாரும் உங்கள் Code மூலம் சேரவில்லை — மேலே உள்ள WhatsApp பகிர் மூலம் அழைக்கவும்!</div>';
+        return;
+      }
+      var paidCnt = list.filter(function (x) { return x.purchased > 0; }).length;
+      var credCnt = list.filter(function (x) { return x.status === "approved"; }).length;
+      var rows = list.map(function (u) {
+        var maskPh = u.phone ? (u.phone.slice(0, 2) + "******" + u.phone.slice(-2)) : "";
+        var stageBadge = "";
+        var nudgeBtn = "";
+        if (u.status === "approved") {
+          stageBadge = '<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-900 text-[10px] font-black">🟢 +1 வரவு கிடைத்தது</span>';
+        } else if (u.purchased > 0) {
+          stageBadge = '<span class="px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-900 text-[10px] font-black">🔵 ஜாதகம் வாங்கினார் • ஒப்புதல் நிலுவை</span>';
+        } else {
+          stageBadge = '<span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[10px] font-black">🟡 சேர்ந்தார் • இன்னும் வாங்கவில்லை</span>';
+          nudgeBtn = '<button type="button" onclick="window.mjNudgeReferredFriendV2824(\'' + _esc(u.phone) + '\',\'' + _esc(u.name) + '\')" class="px-2 py-1 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-[10px] font-black cursor-pointer">📲 Push / நினைவூட்டு</button>';
+        }
+        return '<div class="p-2 rounded-xl bg-white border border-slate-200 flex flex-wrap items-center justify-between gap-1.5">'
+          + '<div class="text-[11px] font-bold text-slate-800"><b>' + _esc(u.name) + '</b> <span class="text-slate-400">' + _esc(maskPh) + '</span><div class="mt-0.5">' + stageBadge + '</div></div>'
+          + nudgeBtn
+          + '</div>';
+      }).join("");
+      box.innerHTML = ''
+        + '<div class="grid grid-cols-3 gap-1.5 text-center mb-2">'
+        + '  <div class="p-1.5 rounded-xl bg-amber-50 border border-amber-200"><div class="text-[10px] font-bold text-amber-800">சேர்ந்தவர்கள்</div><div class="text-sm font-black text-amber-950">' + list.length + '</div></div>'
+        + '  <div class="p-1.5 rounded-xl bg-indigo-50 border border-indigo-200"><div class="text-[10px] font-bold text-indigo-800">வாங்கியவர்கள்</div><div class="text-sm font-black text-indigo-950">' + paidCnt + '</div></div>'
+        + '  <div class="p-1.5 rounded-xl bg-emerald-50 border border-emerald-200"><div class="text-[10px] font-bold text-emerald-800">+1 கிடைத்தது</div><div class="text-sm font-black text-emerald-950">' + credCnt + '</div></div>'
+        + '</div>'
+        + '<div class="space-y-1.5 max-h-48 overflow-y-auto">' + rows + '</div>';
+    } catch (e) {
+      box.innerHTML = '<div class="text-[11px] font-bold text-slate-500">ℹ️ பரிந்துரை விபரம் ஏற்ற முடியவில்லை — மீண்டும் முயற்சிக்கவும்.</div>';
+    }
+  }
+
+  window.mjOpenUserReferralModalV2823 = function () {
+    if (typeof mjCloseSideMenu === "function") { try { mjCloseSideMenu(); } catch (e) {} }
+    var ph = _getMyPhone();
+    var myCode = _makeRefCode(ph);
+    var doc = window._mjUserDocSnapshot || {};
+    var approvedCount = Number(doc.referralApprovedCount || 0) || 0;
+    var alreadyRef = String(doc.referredByCode || "").trim();
+    var refStatus = String(doc.referralStatus || "").trim();
+    var prefillCode = "";
+    try { prefillCode = localStorage.getItem(PENDING_REF_KEY) || ""; } catch (e) {}
+    if (prefillCode === myCode) prefillCode = "";
+
+    var modal = document.getElementById("mjUserReferralModalV2823");
+    if (!modal) {
+      modal = document.createElement("div");
+      modal.id = "mjUserReferralModalV2823";
+      document.body.appendChild(modal);
+    }
+    modal.className = "fixed inset-0 z-[100192] bg-slate-950/85 backdrop-blur-xs flex items-center justify-center p-3 overflow-y-auto";
+    modal.style.zIndex = "100192";
+    modal.style.display = "";
+
+    var claimHtml = "";
+    if (!ph) {
+      claimHtml = '<div class="p-3 rounded-2xl bg-amber-50 border border-amber-300 text-xs font-bold text-amber-950">ℹ️ உங்கள் Referral Code-ஐப் பெற முதலில் மொபைல் எண் மூலம் Login செய்யவும்.</div>';
+    } else if (alreadyRef) {
+      var stLbl = refStatus === "approved" ? "✅ ஒப்புதல் அளிக்கப்பட்டது (+1 வரவு வழங்கப்பட்டது)"
+        : (refStatus === "rejected" ? "❌ நிராகரிக்கப்பட்டது" : "⏳ முதல் ஜாதகம் வாங்கிய பின் +1 வரவு கிடைக்கும்");
+      claimHtml = '<div class="p-3 rounded-2xl bg-emerald-50 border border-emerald-300 text-xs font-bold text-emerald-950">'
+        + '🤝 நீங்கள் பயன்படுத்திய நண்பர் Code: <b class="font-black">' + _esc(alreadyRef) + '</b><div class="mt-1 text-[11px]">நிலை: ' + stLbl + '</div></div>';
+    } else {
+      claimHtml = ''
+        + '<div class="p-3 rounded-2xl bg-indigo-50 border border-indigo-200 space-y-2">'
+        + '  <div class="text-xs font-black text-indigo-950">🎟️ உங்களை அழைத்த நண்பரின் Referral Code உள்ளதா?</div>'
+        + '  <div class="flex gap-2">'
+        + '    <input id="inpUserClaimRefCodeV2823" type="text" maxlength="10" value="' + _esc(prefillCode) + '" placeholder="எ.கா. MJ609681" class="flex-1 px-3 py-2 rounded-xl border-2 border-indigo-300 bg-white text-xs font-black uppercase text-slate-900" />'
+        + '    <button id="btnSubmitRefCodeV2823" type="button" onclick="window.mjSubmitUserReferralCodeV2823()" class="px-3.5 py-2 rounded-xl bg-indigo-700 hover:bg-indigo-800 text-white font-black text-xs cursor-pointer">✅ பதிவு செய்</button>'
+        + '  </div>'
+        + '  <div class="text-[10px] font-bold text-slate-600">நீங்கள் பணம் செலுத்தி முதல் ஜாதகம் வாங்கிய பிறகே அழைத்தவருக்கு +1 இலவச வரவு சேரும்.</div>'
+        + '</div>';
+    }
+
+    modal.innerHTML = ''
+      + '<div class="w-full max-w-md bg-white rounded-3xl shadow-2xl border-2 border-amber-500 overflow-hidden my-auto">'
+      + '  <div class="bg-gradient-to-r from-[#4a0b18] via-[#6b0f22] to-[#4a0b18] text-white px-4 py-3 flex items-center justify-between">'
+      + '    <div>'
+      + '      <div class="text-sm font-black text-amber-300">🎁 நண்பரை அழைக்க — +1 இலவச ஜாதக வரவு!</div>'
+      + '      <div class="text-[11px] font-bold text-amber-100">நண்பர் பணம் செலுத்தி முதல் ஜாதகம் வாங்கியதும் +1 வரவு!</div>'
+      + '    </div>'
+      + '    <button type="button" onclick="window.mjCloseUserReferralModalV2823()" class="px-2.5 py-1 rounded-xl bg-white/15 text-white text-xs font-black cursor-pointer">✕</button>'
+      + '  </div>'
+      + '  <div class="p-4 space-y-3 text-left max-h-[80vh] overflow-y-auto">'
+      + (myCode ? (
+          '<div class="p-3.5 rounded-2xl bg-gradient-to-br from-amber-50 to-orange-50 border-2 border-amber-400 text-center space-y-2">'
+        + '  <div class="text-[11px] font-black text-amber-900">உங்கள் தனிப்பட்ட Referral Code</div>'
+        + '  <div class="text-2xl font-black tracking-widest text-[#5c0b1b]">' + _esc(myCode) + '</div>'
+        + '  <div class="text-[11px] font-bold text-emerald-800">வெற்றிகரமான பரிந்துரைகள்: <b>' + approvedCount + '</b> (+' + approvedCount + ' இலவச வரவுகள்)</div>'
+        + '  <div class="text-[10px] font-bold text-slate-600">நிபந்தனை: அழைக்கப்பட்ட நண்பர் பணம் செலுத்தி குறைந்தது 1 ஜாதகம் வாங்கிய பிறகே +1 இலவச வரவு கிடைக்கும்.</div>'
+        + '  <div class="grid grid-cols-2 gap-2 pt-1">'
+        + '    <button type="button" onclick="window.mjCopyMyRefCodeV2823(\'' + _esc(myCode) + '\')" class="py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-amber-300 font-black text-xs cursor-pointer">📋 Code நகலெடு</button>'
+        + '    <button type="button" onclick="window.mjShareMyRefWhatsAppV2823(\'' + _esc(myCode) + '\')" class="py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-black text-xs cursor-pointer">📲 WhatsApp பகிர்</button>'
+        + '  </div>'
+        + '</div>'
+        + '<div class="p-3 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">'
+        + '  <div class="text-xs font-black text-slate-900">📊 என் பரிந்துரைகள் கண்காணிப்பு (Live Referral Tracking)</div>'
+        + '  <div id="mjUserRefTrackerBoxV2824"><div class="text-[11px] font-bold text-slate-500">⏳ பரிந்துரை நிலை ஏற்றுகிறது...</div></div>'
+        + '</div>'
+      ) : '')
+      + claimHtml
+      + '  </div>'
+      + '</div>';
+    if (myCode) _loadMyReferralTracker(myCode);
+  };
+
+  window.mjCloseUserReferralModalV2823 = function () {
+    var m = document.getElementById("mjUserReferralModalV2823");
+    if (m) { m.classList.add("hidden"); m.style.display = "none"; }
+  };
+
+  window.mjCopyMyRefCodeV2823 = function (code) {
+    try {
+      navigator.clipboard.writeText(code);
+      if (typeof showToast === "function") showToast("📋 உங்கள் Referral Code (" + code + ") நகலெடுக்கப்பட்டது!", "success");
+    } catch (e) { prompt("உங்கள் Referral Code:", code); }
+  };
+
+  window.mjShareMyRefWhatsAppV2823 = function (code) {
+    var baseUrl = window.location.origin + window.location.pathname;
+    var shareLink = baseUrl + "?ref=" + encodeURIComponent(code);
+    var msg = "வணக்கம் ஐயா 🙏 நான் முருகேசன் ஜோதிடம் (38-வருட அசல் பாம்பு பஞ்சாங்கம் & 26-பக்க ஜாதகப் புத்தகம்) App பயன்படுத்துகிறேன்.\n\nநீங்களும் இந்த லிங்கில் சேர்ந்து எனது Referral Code (" + code + ") உள்ளிடுங்கள்:\n" + shareLink;
+    window.open("https://wa.me/?text=" + encodeURIComponent(msg), "_blank");
+  };
+
+  window.mjSubmitUserReferralCodeV2823 = async function () {
+    var ph = _getMyPhone();
+    var myCode = _makeRefCode(ph);
+    var inp = document.getElementById("inpUserClaimRefCodeV2823");
+    var code = String(inp ? inp.value : "").trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
+    if (!ph) {
+      if (typeof showToast === "function") showToast("⚠️ முதலில் Login செய்யவும்!", "error");
+      return;
+    }
+    if (!/^MJ\d{6}$/.test(code)) {
+      if (typeof showToast === "function") showToast("⚠️ சரியான Referral Code (எ.கா. MJ609681) உள்ளிடவும்!", "error");
+      return;
+    }
+    if (code === myCode) {
+      if (typeof showToast === "function") showToast("⚠️ உங்கள் சொந்த Referral Code-ஐ நீங்களே பயன்படுத்த முடியாது!", "error");
+      return;
+    }
+    if (typeof mjDb === "undefined" || !mjDb) {
+      if (typeof showToast === "function") showToast("📶 Cloud இணைப்பு இல்லை!", "error");
+      return;
+    }
+    var btn = document.getElementById("btnSubmitRefCodeV2823");
+    if (btn) { btn.disabled = true; btn.textContent = "⏳..."; }
+    try {
+      var nowIso = new Date().toISOString();
+      await mjDb.collection("panchangam_years").doc("friend_user_" + ph).set({
+        referredByCode: code,
+        referralStatus: "pending_master",
+        referredAt: nowIso
+      }, { merge: true });
+      if (window._mjUserDocSnapshot) {
+        window._mjUserDocSnapshot.referredByCode = code;
+        window._mjUserDocSnapshot.referralStatus = "pending_master";
+      }
+      try { localStorage.removeItem(PENDING_REF_KEY); } catch (e) {}
+      if (typeof showToast === "function") showToast("✅ Referral Code பதிவு செய்யப்பட்டது! நீங்கள் முதல் ஜாதகம் வாங்கிய பின் நண்பருக்கு +1 வரவு சேரும்.", "success");
+      window.mjOpenUserReferralModalV2823();
+    } catch (e) {
+      if (typeof showToast === "function") showToast("❌ பதிவு செய்ய முடியவில்லை: " + (e && e.message ? e.message : e), "error");
+    } finally {
+      if (btn) { btn.disabled = false; btn.textContent = "✅ பதிவு செய்"; }
+    }
+  };
+
+  function _injectReferralMenuButton() {
+    var drawer = document.querySelector("#mjSideMenuDrawer > div:last-child");
+    if (!drawer || document.getElementById("btnMenuUserReferralV2823")) return;
+    var btn = document.createElement("button");
+    btn.id = "btnMenuUserReferralV2823";
+    btn.type = "button";
+    btn.className = "mj-menu-clean-item bg-gradient-to-r from-amber-50 to-orange-50 hover:from-amber-100 hover:to-orange-100 text-[#5b0f1d] border-2 border-amber-400 cursor-pointer";
+    btn.innerHTML = '<span>🎁</span><span>நண்பரை அழைக்க (+1 இலவச வரவு)</span>';
+    btn.onclick = function () { window.mjOpenUserReferralModalV2823(); };
+    var lockCard = drawer.querySelector("[id*='AppLock']");
+    if (lockCard && lockCard.parentNode === drawer) {
+      drawer.insertBefore(btn, lockCard);
+    } else {
+      drawer.appendChild(btn);
+    }
+  }
+
+  function _bootUserReferralV2823() {
+    setTimeout(_injectReferralMenuButton, 600);
+    setTimeout(_injectReferralMenuButton, 1800);
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", _bootUserReferralV2823);
+  } else {
+    _bootUserReferralV2823();
   }
 })();
 </script>
